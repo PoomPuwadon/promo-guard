@@ -1,0 +1,27 @@
+# Files git should never track.
+
+# --- Build output (Maven puts everything it compiles here; always rebuildable) ---
+target/
+
+# --- Maven Wrapper: the jar is downloaded on first run, only the scripts are committed ---
+.mvn/wrapper/maven-wrapper.jar
+
+# --- IDEs (personal editor settings, differ per person) ---
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
+
+# --- Secrets and local config ---
+.env
+*.env.local
+
+# --- AI tooling (personal, not part of the project) ---
+.claude/settings.local.json
+.vibe-wise/
+
+# --- OS junk ---
+.DS_Store
+Thumbs.db

@@ -1,0 +1,13 @@
+# Line endings: Windows uses CRLF, Linux/macOS use LF.
+# Store text files with LF in the repo; git converts on checkout where needed.
+* text=auto eol=lf
+
+# Windows scripts must keep CRLF or cmd.exe can misread them.
+*.cmd text eol=crlf
+*.bat text eol=crlf
+*.ps1 text eol=crlf
+
+# Binary files: never touch their bytes.
+*.jar binary
+*.png binary
+*.jpg binary
