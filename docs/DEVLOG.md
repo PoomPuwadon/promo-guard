@@ -22,3 +22,6 @@ the bad version : just check and write every request that comes in
 - fix 3: optimistic lock, don't really get it
 - fix 4: atomic UPDATE, let the database both check and write in one statement
 - fix 5: redis (probably not exploring within the 3-day challenge window)
+
+**PLANS FOR NEXT SESSIONS:** 
+*campaign API -> bad version -> test to prove overspending -> the 4 fixes make that test pass -> Idempotency key*
