@@ -1,3 +1,7 @@
 spring:
   application:
     name: promo-guard
+  datasource:
+    url: jdbc:postgresql://localhost:5432/promoguard        # template is jdbc:postgresql://HOST:PORT/DATABASE
+    username: admin
+    password: "1234"
