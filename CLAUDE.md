@@ -14,7 +14,8 @@ Not built yet. Planned: `./mvnw spring-boot:run` (needs Docker running),
 
 ## Conventions
 - Conventional Commits: `feat:`, `fix:`, `test:`, `docs:`, `chore:`.
-- One GitHub issue -> one branch -> one pull request. CI must pass before merging.
+- One GitHub issue -> one branch, merged into `main` without a pull request.
+  CI runs on every push and must be green before merging into `main`.
 - Decisions that could reasonably have gone another way get an ADR in `docs/adr/`.
 - Load-test results go in `docs/BENCHMARKS.md`, with the setup they were measured on.
 - `docs/DEVLOG.md` is intentionally rough and honest. Don't polish it.
