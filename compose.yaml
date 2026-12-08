@@ -1,6 +1,6 @@
 services:
   postgres:
-    image: postgres:18 # dont use latest cuz it might not be compatible later
+    image: postgres:19 # dont use latest cuz it might not be compatible later
     environment:
       POSTGRES_DB: promoguard
       POSTGRES_USER: admin
