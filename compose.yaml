@@ -1,0 +1,14 @@
+services:
+  postgres:
+    image: postgres:18 # dont use latest cuz it might not be compatible later
+    environment:
+      POSTGRES_DB: promoguard
+      POSTGRES_USER: admin
+      POSTGRES_PASSWORD: "1234"
+    ports:
+      - "5432:5432" #left side is my PC port that connects to app, right side is what postgres listen to
+
+
+#USEFUL COMMANDS
+#docker compose -f promo-guard/compose.yaml up -d
+#docker compose -f promo-guard/compose.yaml ps
