@@ -1,5 +1,9 @@
 package dev.poom.promoguard.campaign;
 
+// =====================================================================================
+// AI-GENERATED: written by Claude (AI) for speed of development, reviewed by the author.
+// =====================================================================================
+
 import jakarta.validation.constraints.NotBlank;
 import jakarta.validation.constraints.Positive;
 import jakarta.validation.constraints.Size;
