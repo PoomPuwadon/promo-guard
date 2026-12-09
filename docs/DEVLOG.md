@@ -1,6 +1,6 @@
 # Devlog
 
-## 12 dec 2026
+## 7 dec 2026
 
 did a design session, studied the problem and explored the fixes
 
@@ -25,3 +25,24 @@ the bad version : just check and write every request that comes in
 
 **PLANS FOR NEXT SESSIONS:** 
 *campaign API -> bad version -> test to prove overspending -> the 4 fixes make that test pass -> Idempotency key*
+
+
+## 8 dec 2026
+
+was busy, so just experimented with fix no. 1 on a mock memory-based data on Java to test the idea (didn't go so well)
+
+## 9 dec 2026 #1
+
+**Spring Boot, Docker and PostgreSQL initialization**
+- initialized spring boot project template
+- got postgres running in docker
+- learned about images / containers / yaml basics / little bit of debugging 
+- got AI to write up CI testscontainers
+
+
+## 9 dec 2026 #2
+
+- flyway runs the sql files, can only run each one once, updating SHOULD always be adding a new file
+- learned a little bit of SQL for the first time and wrote the V1 file
+- not really enough time to tackle everything, so picked the bad fix, atomic fix, and most of campaign classes to hand write
+- results show bad fix gave out 4x the budget as the atomic fix
