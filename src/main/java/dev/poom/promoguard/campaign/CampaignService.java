@@ -1,3 +1,5 @@
+package dev.poom.promoguard.campaign;
+
 import dev.poom.promoguard.campaign.Campaign;
 import dev.poom.promoguard.campaign.CampaignNotFoundException;
 import dev.poom.promoguard.campaign.CampaignRepository;
