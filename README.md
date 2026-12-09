@@ -32,7 +32,8 @@ Claude is mainly used as a tutor and reviewer, and writes code for parts I can't
 - [ponytail](https://github.com/dietrichgebert/ponytail)
 
 ## status
-Day 0 – planning, nothing built yet
+Completed, tested, and compared the Bad Fix and the Atomic Fix
+a lot to go to really complete this, priority now is k6 loadtesting and Grafana 
 
 ---
 
