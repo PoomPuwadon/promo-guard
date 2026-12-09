@@ -5,3 +5,6 @@ spring:
     url: jdbc:postgresql://localhost:5432/promoguard        # template is jdbc:postgresql://HOST:PORT/DATABASE
     username: admin
     password: "1234"
+  jpa:
+    hibernate:
+      ddl-auto: validate   # Flyway builds the tables; Hibernate only checks them
