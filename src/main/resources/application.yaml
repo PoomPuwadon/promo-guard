@@ -10,4 +10,4 @@ spring:
       ddl-auto: validate   # Flyway builds the tables; Hibernate only checks them
 
 promo:
-  strategy: atomic  
+  strategy: atomic
